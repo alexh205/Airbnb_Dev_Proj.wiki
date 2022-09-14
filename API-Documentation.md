@@ -2,7 +2,8 @@
 
 ## Database Schema Design
 
-![AirBnB DB Schema](https://user-images.githubusercontent.com/95322089/188509719-1ebdefe7-0f5f-4a5e-84b4-f648c75baf9a.jpg)
+![Screen Shot 2022-09-14 at 1 01 57 AM](https://user-images.githubusercontent.com/95322089/190063789-2d0cea15-6327-436b-ac33-f8a9921caea1.jpg)
+
 
 ## API Documentation
 
